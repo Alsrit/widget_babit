@@ -1,0 +1,18 @@
+{
+  "orders": [
+    {"id": "1", "symbol": "BTCUSDT", "type": "limit", "quantity": 0.1, "price": 60000},
+    {"id": "2", "symbol": "ETHUSDT", "type": "market", "quantity": 2, "price": 3000}
+  ],
+  "contracts": [
+    {"id": "c1", "symbol": "BTCUSDT", "status": "open"},
+    {"id": "c2", "symbol": "ETHUSDT", "status": "closed"}
+  ],
+  "trades": [
+    {"id": "t1", "symbol": "BTCUSDT", "side": "buy", "quantity": 0.05, "price": 59000, "timestamp": "2024-07-10T12:34:56"},
+    {"id": "t2", "symbol": "ETHUSDT", "side": "sell", "quantity": 1, "price": 2800, "timestamp": "2024-07-11T13:00:00"}
+  ],
+  "balance": {
+    "available": 10000,
+    "change_percent": 5.2
+  }
+}
